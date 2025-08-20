@@ -1,0 +1,35 @@
+{
+  "name": "module-demo",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npm-run-all --parallel serve watch-sprite",
+    "serve": "npm run generate-sprite && ng serve",
+    "build": "npm run generate-sprite && ng build",
+    "generate-sprite": "node scripts/svg-sprite/generate-svg-sprite.js --icons-path=src/assets/icons --sprite-path=src/assets/sprite/svg-sprite.svg",
+    "watch-sprite": "onchange \"./src/assets/icons/**/*.svg\" --initial --kill -- npm run generate-sprite"
+  },
+  "private": true,
+  "dependencies": {
+    "@angular/common": "^20.1.0",
+    "@angular/compiler": "^20.1.0",
+    "@angular/core": "^20.1.0",
+    "@angular/forms": "^20.1.0",
+    "@angular/platform-browser": "^20.1.0",
+    "@angular/router": "^20.1.0",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0",
+    "uuid": "^11.1.0",
+    "zone.js": "~0.15.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^20.1.5",
+    "@angular/cli": "^20.1.5",
+    "@angular/compiler-cli": "^20.1.0",
+    "npm-run-all": "^4.1.5",
+    "onchange": "^7.1.0",
+    "svgo": "^4.0.0",
+    "typescript": "~5.8.2",
+    "xmldom": "^0.6.0",
+    "xpath": "^0.0.34"
+  }
+}

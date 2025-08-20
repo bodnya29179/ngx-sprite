@@ -1,0 +1,22 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Example with href -->
+  <use href="#circle1" x="50" y="50" />
+  <circle id="circle1" cx="20" cy="20" r="15" fill="blue" />
+
+  <!-- Example with style -->
+  <defs>
+    <linearGradient id="myGradient" gradientTransform="rotate(90)">
+      <stop offset="5%" stop-color="gold" />
+      <stop offset="95%" stop-color="red" />
+    </linearGradient>
+  </defs>
+  <rect x="10" y="100" width="80" height="80" style="fill: url(#myGradient);" />
+
+  <!-- Example with marker-start -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="0" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="black" />
+    </marker>
+  </defs>
+  <line x1="100" y1="150" x2="180" y2="150" stroke="black" stroke-width="2" marker-start="url(#arrow)" />
+</svg>
